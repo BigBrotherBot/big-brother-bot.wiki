@@ -52,7 +52,7 @@ See [[Packages]] for the installation of B3 from easy to use packages.
 h3. Installing Python Egg
 
 # Download and run the setup tools installer if you haven't already.
-# Run: <pre>easy_install -U b3</pre>
+# Run: @easy_install -U b3@
 
 It should be that simple. B3 and all its dependencies should be installed. You
 can skip to Running as a Python Egg
@@ -80,22 +80,18 @@ h2. Running B3
 
 h3. Running as a Python Egg 
 
- 1. Run b3_run specifying your config file:
-<pre>b3_run -c /home/b3/conf/b3.xml</pre>
+# Run b3_run specifying your config file: @b3_run -c /home/b3/conf/b3.xml@
 	
 h3. Running as a Source Install 
 
- 1. Change to the install directory:
-<pre>cd /usr/local/games/b3</pre>
- 1. Run b3_run.py specifying your config file:
-<pre>python ./b3_run.py -c /home/b3/conf/b3.xml</pre>
-??Note: For more options you can run:??
-<pre>b3_run --help</pre> 
+# Change to the install directory: @cd /usr/local/games/b3@
+# Run b3_run.py specifying your config file: @python ./b3_run.py -c /home/b3/conf/b3.xml@
+
+??Note: For more options you can run:?? @b3_run --help@
 
 h3. Checking Status 
 
-Check the b3.log
-<pre>tail -n100 -f b3.log</pre>
+Check the b3.log: @tail -n100 -f b3.log@
 
 h3. Setup Users 
 
