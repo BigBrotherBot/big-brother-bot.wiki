@@ -1,5 +1,3 @@
-[[Manual - Commands]]
-
-[[Manual - Configuration]]
-
-[[Manual - GameConfiguration]]
+* [[Manual - Commands]]
+* [[Manual - Configuration]]
+* [[Manual - GameConfiguration]]
