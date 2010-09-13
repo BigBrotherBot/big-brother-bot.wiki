@@ -1,33 +1,3 @@
-!http://xlr8or.snt.utwente.nl/gallery/d/1769-2/b3-top.png!
+h1. This wiki is no longer maintained!
 
-<div style="float: right;">
-!http://www.bigbrotherbot.com/images/b3-box.png!
-</div>
-
-h1. Big Brother Bot
-
- "Forums":http://www.bigbrotherbot.com/forums | [[Guide]] | [[Community]] | [[Features]]
-
-Big Brother Bot B3 is a complete and total server administration package for online games. B3 is designed primarily to keep your server free from the derelicts of online gaming, but offers more, much more. With the stock configuration files, B3 will will keep your server free from offensive language, and team killers alike. A completely automated and customizable warning system will warn the offending players that this type of behavior is not allowed on your server, and ultimately kick, and or ban them for a predetermined time limit. 
-
-B3 was designed to be easily ported to other online games. Currently, B3 has plugins for the "Call of Duty":http://www.callofduty.com  series, "Urban Terror":http://www.urbanterror.net, "World of Padman":http://www.worldofpadman.com, "Enemy Territory":http://www.enemyterritory.com with the optional (but recommended) "ETPro":http://etpro.anime.net mod, and "Smokin' Guns":http://www.smokin-guns.net. Since these games are based on the Quake III Arena engine, conversion to any game using the engine should be easy.
-
-[[Plugins]] provide much of the functionality for B3. These plugins can easily be configured.
-
-The future of server administering has arrived. Big Brother Bot is here to take charge of your server. Now its time to relax, enjoy some gaming, and not worry about the everyday administering that used to keep you busy while everyone else was having fun. Install B3 today, and rest easy knowing your server is safe, friendly, and jerk free 24/7.
-
-More information can be found in the [[Guide]].
-
-h2. Name Origin
-
-Big Brother is the nominal leader of Oceania in Nineteen Eighty-Four, George Orwell's chilling dystopic novel. The name is now used to mean surveillance in general, usually by a government.
-
-Quoted from "Wikipedia":http://en.wikipedia.org/wiki/Big_Brother_%281984%29
-
-B3's primary purpose is to facilitate surveillance of games servers so Big Brother seemed like an obvious choice.
-
-Big Brother Bot is watching you! 
-
-h2. Forums
-
-More information is available at the "B3 Forums":http://www.bigbrotherbot.com/forums
+Th current documentation can be found "here":http://wiki.bigbrotherbot.net/
