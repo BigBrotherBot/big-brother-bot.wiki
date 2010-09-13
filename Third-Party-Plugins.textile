@@ -1,3 +1,1 @@
-Third party plugins can be found on "this forum":http://www.bigbrotherbot.com/forums/index.php?board=17.0
-
-and also "here":http://www.bigbrotherbot.com/forums/index.php?board=18.0 for those maintained by Xlr8or
+Third party plugins can be found on "this forum":http://www.bigbrotherbot.com/forums/index.php?board=17.0 and also "here":http://www.bigbrotherbot.com/forums/index.php?board=18.0 for those maintained by Xlr8or
