@@ -1,15 +1,15 @@
 h2. Included Plugins
 
- * [[Admin]] - The majority of B3 functionality such as kicking, banning, user management, and warnings
- * [[Advertisement]] - Advertise messages periodically
- * [[Censor]] - Warn users when using banned words
- * [[MapStats]] - Simple transient stats that track stats while the users is connected
- * [[PingWatch]] - Warn users for high/low pings and kick when the ping goes to high
- * [[PunkBuster]] - A few PunkBuster related commands
- * [[SpamControl]] - Warn users for saying too many messages in a short period of time
- * [[Status]] - Dumps an XML file to the server periodically with B3 and user information to be used on your website to display game status
- * [[TeamDamage]] - Monitors team damage and team kills
- * [[Welcome]] - Welcome messages for new and returning users
+ * [[Plugin - Admin]] - The majority of B3 functionality such as kicking, banning, user management, and warnings
+ * [[Plugin - Advertisement]] - Advertise messages periodically
+ * [[Plugin - Censor]] - Warn users when using banned words
+ * [[Plugin - MapStats]] - Simple transient stats that track stats while the users is connected
+ * [[Plugin - PingWatch]] - Warn users for high/low pings and kick when the ping goes to high
+ * [[Plugin - PunkBuster]] - A few PunkBuster related commands
+ * [[Plugin - SpamControl]] - Warn users for saying too many messages in a short period of time
+ * [[Plugin - Status]] - Dumps an XML file to the server periodically with B3 and user information to be used on your website to display game status
+ * [[Plugin - TeamDamage]] - Monitors team damage and team kills
+ * [[Plugin - Welcome]] - Welcome messages for new and returning users
 
 h2. Third Party Plugins 
 
