@@ -4,7 +4,7 @@ h2. Configuration
 
 Config location: b3/conf/plugin_censor.xml
 
-This config file uses [RegularExpressions regular expressions].
+This config file uses [[Regular Expressions]].
 
 h3. settings
 
