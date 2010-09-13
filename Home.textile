@@ -1,7 +1,7 @@
 !http://xlr8or.snt.utwente.nl/gallery/d/1769-2/b3-top.png!
 
 <div style="float: right;">
-!http://xlr8or.snt.utwente.nl/gallery/d/1765-1/b3-box.png!
+!http://www.bigbrotherbot.com/images/b3-box.png!
 </div>
 
 h1. Big Brother Bot
