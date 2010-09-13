@@ -14,7 +14,6 @@ b3.database::
   The connection settings for your database in the following format: @<scheme>://<username>:<password>@<host>/<database>@
 
 <pre>
-#!xml
 <set name="database">mysql://b3:password@localhost/b3</set>
 </pre>
 
@@ -24,7 +23,6 @@ logfile::
   The location you want to store the log created by B3.
 
 <pre>
-#!xml
 <set name="logfile">/home/b3/b3.log</set> 
 </pre>
 
@@ -60,7 +58,6 @@ b3.parser::
  * etpro - Wolfenstein Enemy Territory with etpro mod (available in version B3 1.1.5+)
 
 <pre>
-#!xml
 <set name="parser">cod</set> 
 </pre>
 
@@ -72,14 +69,12 @@ server.game_log::
   The location of your game's log file. 
 
 <pre>
-#!xml
 <set name="game_log">/usr/games/cod/uo/games_mp.log</set> 
 </pre>
 
 If you want to run b3 on a different computer to your server, you can use the following syntax. It will connect over ftp. Python 2.6 is required.
 
 <pre>
-#!xml
 <set name="game_log">ftp://username:password@serverip/path/to/games_mp.log</set>
 </pre>
 
@@ -90,7 +85,6 @@ server.rcon_password::
   The rcon password for your game server.
 
 <pre>
-#!xml
 <set name="rcon_password">password</set>
 </pre>
 
@@ -100,7 +94,6 @@ server.rcon_ip::
   The rcon IP address for your game server. Can be a local IP such as 127.0.0.1.
 
 <pre>
-#!xml
 <set name="rcon_ip">127.0.0.1</set>
 </pre>
 
@@ -111,7 +104,6 @@ server.public_ip::
   The external facing rcon IP address for your game server. This is the same as the IP you give your users to connect.
 
 <pre>
-#!xml
 <set name="public_ip">255.255.255.255</set>
 </pre>
 
@@ -121,7 +113,6 @@ server.port::
   The rcon port for your game server.
 
 <pre>
-#!xml
 <set name="port">28960</set>
 </pre>
 
@@ -133,6 +124,5 @@ server.punkbuster::
   ??Recommended: on if supported and activated in your gameserver??
 
 <pre>
-#!xml
 <set name="punkbuster">on</set>
 </pre>
