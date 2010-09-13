@@ -1,6 +1,6 @@
 Whenever a user kills/bleeds a teammate they will be issued TK points. At a certain number a reprimand will automatically be issued. Should the team damage be an accident, the user that was offended can !forgive the offending user, thus clearing him of TK points. Should the team damage be intentional, a simple !grudge command will stop the offending user from being forgiven in future, thus speeding up the reprimand process.
 
-For a complete description of commands see the [[TK Plugin Commands]].
+For a complete description of commands see the "Commands":/BigBrogherBot/big-brother-bot/manual-commands .
 
 h2. Configuration
 
