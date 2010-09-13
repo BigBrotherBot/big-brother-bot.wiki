@@ -12,7 +12,7 @@ h2. b3
 h3. b3.database
 
 b3.database::
-  The connection settings for your database in the following format: <scheme>://<username>:<password>@<host>/<database>
+  The connection settings for your database in the following format: @<scheme>://<username>:<password>@<host>/<database>@
 
 <pre>
 #!xml
