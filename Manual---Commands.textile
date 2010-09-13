@@ -488,4 +488,4 @@ h2. Team Damage Plugin
 
 @!forgiveclear <name>@
 
-  clear a user's tk points 
+  clear a user's tk points
