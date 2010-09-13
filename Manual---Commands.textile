@@ -1,8 +1,7 @@
 * Level determins the minimum  level needed to run the command.
 * Scope determins whether the message is displayed in public view, private view, or both.
 
-!command <required parameters> [<optional parameters>]
-    description 
+@!command <required parameters> [<optional parameters>] description@
 
 h2. Time Suffixes
 
