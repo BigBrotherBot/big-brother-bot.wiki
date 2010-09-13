@@ -1,3 +1,5 @@
 [[Manual - Commands]]
+
 [[Manual - Configuration]]
+
 [[Manual - GameConfiguration]]
