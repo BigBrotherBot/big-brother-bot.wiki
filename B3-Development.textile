@@ -11,8 +11,8 @@ Here's a list of some of the separate B3 modules and what they do:
  * <b>tailer</b> - A log fail tailing library that works like the tail and head commands. Combines with rvr to tail log files on the server or on remote servers via FTP/HTTP
  * <b>sqlalchemy</b> - Database support for many databases including MySQL, PostgreSQL, and SQLite
  * <b>b3</b> - the core b3 framework that ties the above components together and creates events for plugins to capture. It does not have any game logic, those will be implemented in plugins.
- * <b>b3-game-*</b> - These are game adapters, such as b3-game-cod and b3-game-urbanterror. They convert log file messages into b3 events and capture b3 events and send them as rcon commands. This completely decouples b3 from any specific game making it easy to adapt to any new game.
- * <b>b3-plugin-*</b> - These are the actual logic of b3 such as b3-plugin-admin and b3-plugin-tk. They listen for events, act on them, and create events in response. They are what make b3 useful. Most plugins will work with any game as long as the game supports the minimum. Some plugins may be game specific such as VOIP plugins. These will be denoted like "b3-plugin-voip-cod4".
+ * <b>b3-game-...</b> - These are game adapters, such as b3-game-cod and b3-game-urbanterror. They convert log file messages into b3 events and capture b3 events and send them as rcon commands. This completely decouples b3 from any specific game making it easy to adapt to any new game.
+ * <b>b3-plugin-...</b> - These are the actual logic of b3 such as b3-plugin-admin and b3-plugin-tk. They listen for events, act on them, and create events in response. They are what make b3 useful. Most plugins will work with any game as long as the game supports the minimum. Some plugins may be game specific such as VOIP plugins. These will be denoted like "b3-plugin-voip-cod4".
 
 Installing b3 will be as simple as `easy_install b3`. To install a game such as cod4 would simply be `easy_install b3-game-cod4`. This will also install b3 if b3 isn't installed. Installing plugins are the same and will install any plugins that the other plugins requires.
 
