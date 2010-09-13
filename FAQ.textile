@@ -1,4 +1,4 @@
-h2 Why does B3 not respond to my commands?
+h2. Why does B3 not respond to my commands?
 
 If B3 seems to be ignoring your commands there are a few possible problems:
 
