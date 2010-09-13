@@ -121,7 +121,7 @@ h3. server.punkbuster
 server.punkbuster::
   Whether your want to use the [BotManual/Plugins/Punkbuster Punkbuster] plugin to manage kicks, bans, and user identification. 
 
-  ??Recommended: on??
+  ??Recommended: on if supported and activated in your gameserver??
 
 <pre>
 #!xml
