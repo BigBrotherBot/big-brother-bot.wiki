@@ -1,1 +1,11 @@
-Our wiki has moved to "wiki.bigbrotherbot.net":http://wiki.bigbrotherbot.net
+Some games require special configuration to work with B3.
+
+h2. All Games
+
+h3. g_logsync
+
+All Quake 3 based games (cod, cod2, cod4, iourt41, q3a, wop) require you to set g_logsync to 2 in the game config. This setting causes the game log buffer to write to the log immediately instead of being buffered and only writing at map change or when the buffer is full.
+
+<pre>
+set g_logsync 2
+</pre>
