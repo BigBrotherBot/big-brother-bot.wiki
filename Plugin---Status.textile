@@ -1,0 +1,24 @@
+The Status Plugin will write an XML file with player information and server settings periodically.
+
+h2. Configuration
+
+<pre><code><configuration plugin="status">
+	<settings name="settings">
+		<set name="interval">60</set>
+		<set name="output_file">~/status.xml</set>
+	</settings>
+</configuration>
+</code></pre>
+
+* *interval:* defines the delay in seconds between two writes.
+* *output_file:* defines where to write the file on the filesystem.
+
+If you are using Microsoft Windows operating system, your config file shoud look like :
+
+<pre><code><configuration plugin="status">
+	<settings name="settings">
+		<set name="interval">60</set>
+		<set name="output_file">c:/wamp/www/status.xml</set>
+	</settings>
+</configuration>
+</code></pre>
