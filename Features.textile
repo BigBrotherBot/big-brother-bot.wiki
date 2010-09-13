@@ -14,7 +14,7 @@
     * Map stats plugin: Player stats are tracked for the duration of the map and available to the user. Skill points are awarded and subtracted based on a linear scale system.
     * Map list and next map commands
     * Private or Loud commands: Command responses can be forced global or private by admins.
-    * [[Plugin - Team Damage]]: Whenever a user kills or bleeds a teammate they will be issued TK points. When users reach maximum TK points they will be warned, and kicked if not forgiven. If a player does too much damage in a short time he is temp-banned without warning.
+    * [[Plugin - TeamDamage]]: Whenever a user kills or bleeds a teammate they will be issued TK points. When users reach maximum TK points they will be warned, and kicked if not forgiven. If a player does too much damage in a short time he is temp-banned without warning.
     * Spawn Shooting Warnings: Players shooting teammates at spawn will be issued extra TK points. It is typical for a team killer to kill the whole team at spawn, B3 will detect this and temp-ban the user within 2 team kills. Warnings are issed for single shots.
     * Regular status can be appointed to trusted frequent players. These players have access to non-admin special privelages and commands.
     * Every command can be configured individualy to determine which user groups can use them.
