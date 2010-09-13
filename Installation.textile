@@ -103,11 +103,12 @@ Check the b3.log: @tail -n100 -f b3.log@
 
 h3. Setup Users 
 
-??If you have the Python Egg installation:??
+??Versions prior to v1.1.4:??
 # Change iamgod to 0 in the b3/conf/plugin_admin.xml
 # Connect to the server and type !iamgod. This will register you as the server
    owner. 
 # Change iamgod back to "none" after you are registered.
 
-??If you have the Source installation:??
+??Newer versions:??
+# Make sure there is NO iamgod setting in your b3/conf/plugin_admin.xml whatsoever!
 # Connect to the server and type !iamgod. This will register you as the server owner. 
