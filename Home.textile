@@ -1,6 +1,6 @@
 h1. Big Brother Bot
 
- * [[BotGuide]]
+ * [[Guide]]
  * [[Community]]
  * [[Features]]
 
