@@ -443,6 +443,7 @@ h2. Team Damage Plugin
 * Scope Public
 
 @!forgive [<name>]@
+
   forgive a player for team damaging 
 
 @!forgiveall @
