@@ -1,7 +1,8 @@
 * Level determins the minimum  level needed to run the command.
 * Scope determins whether the message is displayed in public view, private view, or both.
 
-@!command <required parameters> [<optional parameters>] description@
+!command <required parameters> [<optional parameters>]
+    description 
 
 h2. Time Suffixes
 
@@ -59,308 +60,361 @@ Example:
   You can use the !lookup command to find offline users in the database.
 
 h2. Admin Plugin 
+
 h3. !register
+
 * Level 0
 * Scope Private
 
 h3. !register
-    register youself as a basic user 
+
+register youself as a basic user 
 
 h3. !help [<command|* Level>]
+
 * Level 0
 * Scope Private
 
     get info on how to use a command, you can use "*" for partial matches 
 
 h3. !regtest
+
 * Level 0
 * Scope Public or Private
 
     display your current user status 
 
 h3. !time
+
 * Level 1
 * Scope Public or Private
 
     display the servers current time 
 
 h3. !maps
+
 * Level 2
 * Scope Public or Private
 
     list the server map rotation 
 
 h3. !nextmap
+
 * Level 2
 * Scope Public or Private
 
     display the next map in rotation 
 
 h3. !seen <name>
+
 * Level 2
 * Scope Public or Private
 
     when was this player last seen? 
 
 h3. !admins
+
 * Level 20
 * Scope Public or Private
 
     lists all the online admins 
 
 h3. !b3
+
 * Level 20
 * Scope Public or Private
 
     say b3 version info 
 
 h3. !greeting [<greeting>]
+
 * Level 20
 * Scope Private
 
     set or list your greeting 
 
 h3. !list
+
 * Level 20
 * Scope Public or Private
 
     list all connected players 
 
 h3. !say
+
 * Level 20
 * Scope Public
 
     say a message to all players 
 
 h3. !spam <name> <message>
+
 * Level 20
 * Scope Public
 
     spam a predefined message 
 
 h3. !spams
+
 * Level 20
 * Scope Private
 
     list spam messages 
 
 h3. !warn <name> [<warning>]
+
 * Level 20
 * Scope Public
 
     warn user 
 
 h3. !warninfo <name>
+
 * Level 20
 * Scope Public or Private
 
     display how many warning points a user has 
 
 h3. !warnremove <name>
+
 * Level 20
 * Scope Public
 
     remove a users last warning 
 
 h3. !warns
+
 * Level 20
 * Scope Private
 
     list warnings 
 
 h3. !warntest <warning>
+
 * Level 20
 * Scope Private
 
     test a warning 
 
 h3. !admintest
+
 * Level 40
 * Scope Public or Private
 
     display your current user status 
 
 h3. !aliases <name>
+
 * Level 40
 * Scope Public or Private
 
     list a players aliases 
 
 h3. !baninfo <name>
+
 * Level 40
 * Scope Public or Private
 
     display how many bans a user has 
 
 h3. !find <name>
+
 * Level 40
 * Scope Public or Private
 
     test to find a connected player 
 
 h3. !kick <name> [<reason>]
+
 * Level 40
 * Scope Public
 
     kick a player 
 
 h3. !leveltest [<name>]
+
 * Level 40
 * Scope Public or Private
 
     display the status of a user 
 
 h3. !scream <message>
+
 * Level 40
 * Scope Public
 
     yell a message to all players 
 
 h3. !tempban <name> <duration> [<reason>]
+
 * Level 40
 * Scope Public
 
     Temporarily ban a player. You can use Time Suffixes for durations. 
 
 h3. !ban <name> [<reason>]
+
 * Level 60
 * Scope Public
 
     ban a player for settings.ban_duration time 
 
 h3. !permban <name> [<reason>]
+
 * Level 80
 * Scope Public
 
     Permantly ban a player. 
 
 h3. !spank <name> [<reason>]
+
 * Level 60
 * Scope Public
 
     spank a player, naughty boy! 
 
 h3. !unban <name>
+
 * Level 60
 * Scope Public
 
     un-ban a player 
 
 h3. !clear [<player>]
+
 * Level 80
 * Scope Public
 
     clear all tk points and warnings 
 
 h3. !lookup <name>
+
 * Level 80
 * Scope Private
 
     lookup a player in the database 
 
 h3. !makereg <name>
+
 * Level 80
 * Scope Public
 
     make a name a regular * Level 1 user 
 
 h3. !map <map>
+
 * Level 80
 * Scope Public
 
     switch current map 
 
 h3. !restart
+
 * Level 80
 * Scope Public
 
     restart b3 
 
 h3. !warnclear <name>
+
 * Level 80
 * Scope Public
 
     clear all of a users warnings 
 
 h3. !clientinfo <name> <field>
+
 * Level 90
 * Scope Public or Private
 
     get info about a client 
 
 h3. !cmdlevel <command> <level>
+
 * Level 90
 * Scope Private
 
     set a commands level
 
 h3. !delgroup <group>
+
 * Level 90
 * Scope Private
 
     remove a group and remove all clients from the group 
 
 h3. !editgroup <group> <-n|-k|-l> <value>
+
 * Level 90
 * Scope Private
 
     change a group's settings 
 
 h3. !groups <name>
+
 * Level 90
 * Scope Private
 
     lists all the player's groups 
 
 h3. !newgroup <keyword> <level> <name>
+
 * Level 90
 * Scope Private
 
     create a new group 
 
 h3. !pause <duration>
+
 * Level 90
 * Scope Public
 
     pause the bot from parsing 
 
 h3. !putgroup <client> <group>
+
 * Level 90
 * Scope Public or Private
 
     add a client to a group 
 
 h3. !rebuild
+
 * Level 90
 * Scope Private
 
     sync up connected players 
 
 h3. !ungroup <client> <group>
+
 * Level 90
 * Scope Public or Private
 
     remove a client from a group 
 
 h3. !die
+
 * Level 100
 * Scope Public or Private
 
     shutdown b3 
 
 h3. !disable <plugin>
+
 * Level 100
 * Scope Public or Private
 
     disable a plugin 
 
 h3. !enable <plugin>
+
 * Level 100
 * Scope Public or Private
 
     enable a disabled plugin 
 
 h3. !reconfig
+
 * Level 100
 * Scope Private
 
@@ -369,12 +423,14 @@ h3. !reconfig
 h2. Stats Plugin
 
 h3. !mapstats [<name>]
+
 * Level 1
 * Scope Public or Private
 
     display the current maps stats for a user 
 
 h3. !testscore <name>
+
 * Level 1
 * Scope Public or Private
 
@@ -383,6 +439,7 @@ h3. !testscore <name>
 h2. Team Damage Plugin
 
 h3. !forgive
+
 * Level 0
 * Scope Public
 
@@ -390,38 +447,45 @@ h3. !forgive [<name>]
   forgive a player for team damaging 
 
 h3. !forgiveall 
+
 * Level 0
 * Scope Public
- 
+
   forgive all attacker tk points 
 
 h3. !forgiveprev 
+
 * Level 0
 * Scope Public
 
   forgive the last person to tk you 
 
 h3. !forgivelist 
+
 * Level 0
 * Scope Private
 
   list all the players who have shot you 
 
 h3. !grudge [<name>] 
+
 * Level 0
 * Scope Public
 
   grudge a player for team damaging, a grudge player will not be auto-forgiven 
 
 h3. !forgiveinfo <name> 
+
 * Level 20
 * Scope Public or Private
 
   display a user's tk points 
 
 h3. !forgiveclear 
+
 * Level 60
 * Scope Public or Private
 
 h3. !forgiveclear <name> 
+
   clear a user's tk points 
