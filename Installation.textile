@@ -43,11 +43,11 @@ You have three choices of installation for b3. You can use the easy to install p
 
 h3. Installing the Dependencies 
 
-See [[Dependencies]] for the installation of B3's dependencies.
+See [[Installation - Dependencies]] for the installation of B3's dependencies.
 
 h3. Installing Packages 
 
-See [[Packages]] for the installation of B3 from easy to use packages.
+See [[Installation - Packages]] for the installation of B3 from easy to use packages.
 
 h3. Installing Python Egg
 
