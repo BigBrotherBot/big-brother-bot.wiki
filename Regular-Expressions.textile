@@ -1,0 +1,4 @@
+B3 uses regular expressions for text matching. For help on regular expressions, check out these tutorials:
+
+  * "http://www.amk.ca/python/howto/regex/":http://www.amk.ca/python/howto/regex/
+  * "Google":http://www.google.com/search?q=%22regular+expressions%22
