@@ -6,11 +6,11 @@ h1. Big Brother Bot
 
 h2. Requirements
 
- 1. Python 2.3+ - http://www.python.org
- 1. MySQL-python (Tested with 1.0 and 1.2.2) - http://sourceforge.net/project/showfiles.php?group_id=22307&package_id=15775
- 1. MySQL (Tested with MySQL 5) - http://www.mysql.com/
- 1. Python Elementtree package - http://effbot.org/downloads/#elementtree
- 1. setuptools - http://peak.telecommunity.com/dist/ez_setup.py (download and run)
+ # Python 2.3+ - http://www.python.org
+ # MySQL-python (Tested with 1.0 and 1.2.2) - http://sourceforge.net/project/showfiles.php?group_id=22307&package_id=15775
+ # MySQL (Tested with MySQL 5) - http://www.mysql.com/
+ # Python Elementtree package - http://effbot.org/downloads/#elementtree
+ # setuptools - http://peak.telecommunity.com/dist/ez_setup.py (download and run)
 
 h2. License
 
@@ -42,80 +42,68 @@ h2. Installation
 You have three choices of installation for b3. You can use the easy to install packages, the Python Egg, or the source distribution, where the egg is an older version of B3. The source install, or the install packages are recommended, since they contains many important features and updates.
 
 h3. Installing the Dependencies 
-See [wiki:BotInstall/Dependencies] for the installation of B3's dependencies.
+
+See [[Dependencies]] for the installation of B3's dependencies.
 
 h3. Installing Packages 
 
-See [wiki:BotInstall/Packages] for the installation of B3 from easy to use packages.
+See [[Packages]] for the installation of B3 from easy to use packages.
 
 h3. Installing Python Egg
 
- 1. Download and run the setup tools installer if you haven't already.
- 2. Run `easy_install -U b3`.
+# Download and run the setup tools installer if you haven't already.
+# Run: <pre>easy_install -U b3</pre>
 
 It should be that simple. B3 and all its dependencies should be installed. You
 can skip to Running as a Python Egg
 
 h3. Installing Source Distribution 
 
- 1. Download the latest source distribution from Github at http://github.com/BigBrotherBot/big-brother-bot/tree/master
- 2. Extract the package to a suitable location, example: /usr/local/games/b3
+# Download the latest source distribution from Github at http://github.com/BigBrotherBot/big-brother-bot/tree/master
+# Extract the package to a suitable location, example: /usr/local/games/b3
 
 h2. Setting up MySQL 
 
- 1. Create a database in MySQL for B3 to use. Create a user that has full 
-   permissions on this database for B3. 
-
-   '''Note''': You could also do this by running the script b3/docs/b3-db.sql on
-   MySQL,but don't forget to edit the password in that file first.
-
- 2. Run the B3 database SQL script (b3/docs/b3.sql) on your B3 database.
+# Create a database in MySQL for B3 to use. Create a user that has full permissions on this database for B3. 
+   ??Note: You could also do this by running the script b3/docs/b3-db.sql on MySQL,but don't forget to edit the password in that file first.??
+# Run the B3 database SQL script (b3/docs/b3.sql) on your B3 database.
 
 h2. Configuring B3 
 
-See [wiki:BotManual/Configuration Configuring B3] for configuration information for B3.
+See [[Configuration]] for configuration information for B3.
 
 h2. Configuring your game 
 
-See [wiki:BotManual/GameConfiguration Game Configuration] for configuring your game.
-
+See [[GameConfiguration]] for configuring your game.
 
 h2. Running B3 
 
 h3. Running as a Python Egg 
 
  1. Run b3_run specifying your config file:
-{{{
-b3_run -c /home/b3/conf/b3.xml
-}}}
+<pre>b3_run -c /home/b3/conf/b3.xml</pre>
 	
 h3. Running as a Source Install 
 
  1. Change to the install directory:
-{{{
-cd /usr/local/games/b3
-}}}
+<pre>cd /usr/local/games/b3</pre>
  1. Run b3_run.py specifying your config file:
-{{{
-python ./b3_run.py -c /home/b3/conf/b3.xml
-}}}
-
-'''Note''': You can run `b3_run --help` for more options.
+<pre>python ./b3_run.py -c /home/b3/conf/b3.xml</pre>
+??Note: For more options you can run:??
+<pre>b3_run --help</pre> 
 
 h3. Checking Status 
 
- 1. Check b3.log
-{{{
-tail -n100 -f b3.log
-}}}
+Check the b3.log
+<pre>tail -n100 -f b3.log</pre>
 
 h3. Setup Users 
 
-'''If you have the Python Egg installation:'''
- 1. Change iamgod to 0 in the b3/conf/plugin_admin.xml
- 1. Connect to the server and type !iamgod. This will register you as the server
+??If you have the Python Egg installation:??
+# Change iamgod to 0 in the b3/conf/plugin_admin.xml
+# Connect to the server and type !iamgod. This will register you as the server
    owner. 
- 1. Change iamgod back to "none" after you are registered.
-'''If you have the Source installation:'''
+# Change iamgod back to "none" after you are registered.
 
- 1. Connect to the server and type !iamgod. This will register you as the server owner. 
+??If you have the Source installation:??
+# Connect to the server and type !iamgod. This will register you as the server owner. 
