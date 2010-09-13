@@ -1,6 +1,7 @@
 <div style="float: right;">
 !http://xlr8or.snt.utwente.nl/gallery/d/1765-1/b3-box.png!
 </div>
+
 h1. Big Brother Bot
 
  * [[Guide]]
