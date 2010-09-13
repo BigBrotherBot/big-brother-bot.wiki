@@ -8,7 +8,7 @@ This config file uses [RegularExpressions regular expressions].
 
 h3. settings
 
-<pre>
+<pre><code>
 #!xml
 <settings name="settings">
     <!--
@@ -16,10 +16,10 @@ h3. settings
     -->
     <set name="max_level">40</set>
 </settings>
-</pre>
+</code></pre>
 
 h3. badwords
-<pre>
+<pre><code>
 #!xml
 <badwords>
     <!--
@@ -45,4 +45,4 @@ h3. badwords
         <word>dang</word>
     </badword>
 </badwords>
-</pre>
+</code></pre>
