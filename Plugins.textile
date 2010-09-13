@@ -1,6 +1,6 @@
 h2. Included Plugins
 
- * "Plugin - Admin":/BigBrotherBot/big-brother-bot/manual-commands - The majority of B3 functionality such as kicking, banning, user management, and warnings
+ * [[Plugin - Admin]] - The majority of B3 functionality such as kicking, banning, user management, and warnings
  * [[Plugin - Advertisement]] - Advertise messages periodically
  * [[Plugin - Censor]] - Warn users when using banned words
  * [[Plugin - MapStats]] - Simple transient stats that track stats while the users is connected
