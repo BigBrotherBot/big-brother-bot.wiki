@@ -9,7 +9,6 @@ h2. Requirements
  # Python 2.3+ - "www.python.org":http://www.python.org
  # MySQL-python (Tested with 1.0 and 1.2.2) - "http://sourceforge.net/projects/mysql-python/files/":http://sourceforge.net/projects/mysql-python/files/
  # MySQL (Tested with MySQL 5) - "www.mysql.com":http://www.mysql.com/
- # Python Elementtree package - "http://effbot.org/downloads/#elementtree":http://effbot.org/downloads/#elementtree
  # setuptools - "http://peak.telecommunity.com/dist/ez_setup.py":http://peak.telecommunity.com/dist/ez_setup.py (download and run)
 
 h2. License
