@@ -4,7 +4,7 @@
 # Modify b3.xml
 <pre>vi b3.xml</pre>
 
-See [wiki:BotManual/Plugins Plugins] for configuration options for plugins.
+See [[Plugins]] for configuration options for plugins.
 
 h2. b3
 
