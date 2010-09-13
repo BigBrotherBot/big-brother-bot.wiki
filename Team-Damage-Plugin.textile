@@ -10,22 +10,22 @@ h3. settings
 <pre>
 #!xml
 <settings name="settings">
-    <!--
-    max_points: Maximum points before a player is kicked for tk damage. If a player reaches 150% this amount he will be kicked without warning.
-    -->
-    <set name="max_points">400</set>
-    <!--
-    levels: Level definitions for tk point levels, comma seperated
-    -->
-    <set name="levels">0,1,2,20,40</set>
-    <!--
-    round_grace: How many seconds after round start is considered fireing at spawn
-    -->
-    <set name="round_grace">7</set>
-    <!--
-    issue_warning: Warning issued to players fireing at spawn.
-    -->
-    <set name="issue_warning">sfire</set>
+	<!--
+	max_points: Maximum points before a player is kicked for tk damage. If a player reaches 150% this amount he will be kicked without warning.
+	-->
+	<set name="max_points">400</set>
+	<!--
+	levels: Level definitions for tk point levels, comma seperated
+	-->
+	<set name="levels">0,1,2,20,40</set>
+	<!--
+	round_grace: How many seconds after round start is considered fireing at spawn
+	-->
+	<set name="round_grace">7</set>
+	<!--
+	issue_warning: Warning issued to players fireing at spawn.
+	-->
+	<set name="issue_warning">sfire</set>
 </settings>
 </pre>
 
@@ -83,6 +83,7 @@ h3. messages
 </pre>
 
 h3. level_# 
+
 TK level blocks define how TK points are acquired. A level_# block must be defined for each level defined by levels in [ settings ]. You do not have to make a level block for every level. You only have to define them for the levels in which the previous values change.
 
 <pre>
