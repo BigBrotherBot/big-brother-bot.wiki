@@ -2,13 +2,12 @@
    /home/b3/conf
 # Copy the config files from /install/path/b3/conf to /home/b3/conf. You only need to copy the file that you are going to modify here.
 # Modify b3.xml
-<pre>
-vi b3.xml
-</pre>
+<pre>vi b3.xml</pre>
 
 See [wiki:BotManual/Plugins Plugins] for configuration options for plugins.
 
 h2. b3
+
 h3. b3.database
 
 b3.database::
