@@ -9,3 +9,17 @@ All Quake 3 based games (cod, cod2, cod4, iourt41, q3a, wop) require you to set 
 <pre>
 set g_logsync 2
 </pre>
+
+h2. Urban Terror
+
+<pre>
+set g_logsync "2"   //0=no log, 1=buffered, 2=continuous, 3=append
+set g_loghits "1"    // log hits which allows b3 to recognize headshots and xlrstats to provide hit location statistics
+</pre>
+
+h2. Smokin' Guns
+
+<pre>
+set g_logsync "1" 
+set g_debugDamage "1" // log hits
+</pre>
