@@ -13,4 +13,4 @@ h2. Included Plugins
 
 h2. Third Party Plugins 
 
-For information on plugins created for B3 by other developers, see [wiki:ThirdPartyPlugins].
+For information on plugins created for B3 by other developers, see [[Third Party Plugins]].
