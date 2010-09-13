@@ -68,6 +68,13 @@ h2. Setting up MySQL
    ??Note: You could also do this by running the script b3/docs/b3-db.sql on MySQL,but don't forget to edit the password in that file first.??
 # Run the B3 database SQL script (b3/docs/b3.sql) on your B3 database.
 
+h3. Do do so, either use 
+# "phpmyadmin":http://www.phpmyadmin.net if you have it installed
+# "MySQL Gui Tools":http://dev.mysql.com/downloads/gui-tools/5.0.html
+# or, if you have a Linux system, run the following commands :
+<pre><code>mysql -u root -p <mysql password> < b3-db.sql
+mysql -u root -p <mysql password> < b3.sql</code></pre>
+
 h2. Configuring B3 
 
 See [[Manual - Configuration]] for configuration information for B3.
