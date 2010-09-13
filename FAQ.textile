@@ -8,8 +8,8 @@ If B3 seems to be ignoring your commands there are a few possible problems:
 
 h2. Does B3 have to be installed on the game server?
 
-No. B3 can read your game log file through a FTP access. See [[manual-configuration]]
+No. B3 can read your game log file through a FTP access. See [[Manual - Configuration]]
 
 h2. Can B3 run remotely?
 
-Yes. see [[manual-configuration]]
+Yes. see [[Manual - Configuration]]
