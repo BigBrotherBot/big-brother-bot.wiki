@@ -4,4 +4,4 @@
  * [[FAQ]] - Frequently Asked Questions and Answers
  * [[Plugins]] - Plugins made for B3
  * [[Contributors]] - The people that make B3 work
- * "SourceRepositoryr":http://github.com/BigBrotherBot/big-brother-bot/tree/maste - Source is located here on GitHub and on it's Forks. Main development fork can be found "here":http://github.com/xlr8or/
+ * "SourceRepository":http://github.com/BigBrotherBot/big-brother-bot/tree/master - Source is located here on GitHub and on it's Forks. Main development fork can be found "here":http://github.com/xlr8or/
