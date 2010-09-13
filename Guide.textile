@@ -1,5 +1,3 @@
-h1. Guide
-
  * [[Community]] - The B3 community
  * [[Installation]] - How to install B3
  * [[Manual]] - Information on how to use B3
