@@ -1,16 +1,16 @@
 h1. Big Brother Bot
 
- * Official website (http://www.bigbrotherbot.com)
- * Forums (http://www.bigbrotherbot.com/forums)
- * Documentation (http://www.bigbrotherbot.com/b3.html)
+ * Official website ("http://www.bigbrotherbot.com":http://www.bigbrotherbot.com)
+ * Forums ("www.bigbrotherbot.com/forums":http://www.bigbrotherbot.com/forums)
+ * Old Documentation ("www.bigbrotherbot.com/b3.html":http://www.bigbrotherbot.com/b3.html)
 
 h2. Requirements
 
  # Python 2.3+ - http://www.python.org
- # MySQL-python (Tested with 1.0 and 1.2.2) - http://sourceforge.net/project/showfiles.php?group_id=22307&package_id=15775
- # MySQL (Tested with MySQL 5) - http://www.mysql.com/
- # Python Elementtree package - http://effbot.org/downloads/#elementtree
- # setuptools - http://peak.telecommunity.com/dist/ez_setup.py (download and run)
+ # MySQL-python (Tested with 1.0 and 1.2.2) - "http://sourceforge.net/projects/mysql-python/files/":http://sourceforge.net/projects/mysql-python/files/
+ # MySQL (Tested with MySQL 5) - "www.mysql.com":http://www.mysql.com/
+ # Python Elementtree package - "http://effbot.org/downloads/#elementtree":http://effbot.org/downloads/#elementtree
+ # setuptools - "http://peak.telecommunity.com/dist/ez_setup.py":http://peak.telecommunity.com/dist/ez_setup.py (download and run)
 
 h2. License
 
@@ -59,7 +59,7 @@ can skip to Running as a Python Egg
 
 h3. Installing Source Distribution 
 
-# Download the latest source distribution from Github at http://github.com/BigBrotherBot/big-brother-bot/tree/master
+# Download the latest source distribution from Github at "http://github.com/BigBrotherBot/big-brother-bot/tree/master":http://github.com/BigBrotherBot/big-brother-bot/tree/master
 # Extract the package to a suitable location, example: /usr/local/games/b3
 
 h2. Setting up MySQL 
