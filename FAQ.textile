@@ -1,15 +1,1 @@
-h2. Why does B3 not respond to my commands?
-
-If B3 seems to be ignoring your commands there are a few possible problems:
-
-# You need to ensure your [wiki:BotManual/Configuration#server server settings] are correct, specifically [wiki:BotManual/Configuration#server.game_log game_log], [wiki:BotManual/Configuration#server.rcon_ip rcon_ip], and [wiki:BotManual/Configuration#server.rcon_password rcon_password].
-# You need to set [wiki:BotManual/GameConfiguration#g_logsync g_logsync].
-# B3 only responds to public messages, not team or private messages. However, B3 will respond to private messages sent to yourself if your game supports it and the user has sufficient access privileges.
-
-h2. Does B3 have to be installed on the game server?
-
-No. B3 can read your game log file through a FTP access. See [[Manual - Configuration]]
-
-h2. Can B3 run remotely?
-
-Yes. see [[Manual - Configuration]]
+Our wiki has moved to "wiki.bigbrotherbot.net":http://wiki.bigbrotherbot.net
