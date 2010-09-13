@@ -1,0 +1,129 @@
+# Create a directory to store your b3 log files and config files, example:
+   /home/b3/conf
+# Copy the config files from /install/path/b3/conf to /home/b3/conf. You only need to copy the file that you are going to modify here.
+# Modify b3.xml
+<pre>
+vi b3.xml
+</pre>
+
+See [wiki:BotManual/Plugins Plugins] for configuration options for plugins.
+
+h2. b3
+h3. b3.database
+
+b3.database::
+  The connection settings for your database in the following format: <scheme>://<username>:<password>@<host>/<database>
+
+<pre>
+#!xml
+<set name="database">mysql://b3:password@localhost/b3</set>
+</pre>
+
+h3. b3.logfile
+
+logfile::
+  The location you want to store the log created by B3.
+
+<pre>
+#!xml
+<set name="logfile">/home/b3/b3.log</set> 
+</pre>
+
+h3. b3.log_level
+
+b3.log_level::
+  The amount of logging you want in your [#b3.logfile]. Lower numbers log more information and contain all the messages with higher numbers after it.
+
+  * 8 - Extra verbose debugging
+  * 9 - Verbose debugging
+  * 10 - Debugging
+  * 20 - Extra information
+  * 21 - B3 log messages
+  * 22 - Game log messages
+  * 30 - Warnings
+  * 40 - Errors
+  * 50 - Critical errors
+
+  ??Note:?? Leave log_level at 9 for debugging, If there is a bug found we will need your b3.log.
+
+h3. b3.parser
+
+b3.parser::
+  The name of the game parser you want to use. The following options are available. If your game is based on the Quake 3 engine and is not listed, you can try using the q3a parser or any of the parsers listed below.
+
+ * q3a - Quake 3 Arena
+ * cod - Call of Duty and Call of Duty : UO
+ * cod2 - Call of Duty 2
+ * cod4 - Call of Duty 4
+ * iourt41 - io Urban Terror
+ * wop - World of Padman
+
+<pre>
+#!xml
+<set name="parser">cod</set> 
+</pre>
+
+h2. server
+
+h3. server.game_log
+
+server.game_log::
+  The location of your game's log file. 
+
+<pre>
+#!xml
+<set name="game_log">/usr/games/cod/uo/games_mp.log</set> 
+</pre>
+
+h3. server.rcon_password
+
+server.rcon_password::
+  The rcon password for your game server.
+
+<pre>
+#!xml
+<set name="rcon_password">password</set>
+</pre>
+
+h3. server.rcon_ip
+
+server.rcon_ip::
+  The rcon IP address for your game server. Can be a local IP such as 127.0.0.1.
+
+<pre>
+#!xml
+<set name="rcon_ip">127.0.0.1</set>
+</pre>
+
+
+h3. server.public_ip
+
+server.public_ip::
+  The external facing rcon IP address for your game server. This is the same as the IP you give your users to connect.
+
+<pre>
+#!xml
+<set name="public_ip">255.255.255.255</set>
+</pre>
+
+h3. server.port
+
+server.port::
+  The rcon port for your game server.
+
+<pre>
+#!xml
+<set name="port">28960</set>
+</pre>
+
+h3. server.punkbuster
+
+server.punkbuster::
+  Whether your want to use the [BotManual/Plugins/Punkbuster Punkbuster] plugin to manage kicks, bans, and user identification. 
+
+  ??Recommended: on??
+
+<pre>
+#!xml
+<set name="punkbuster">on</set>
+</pre>
