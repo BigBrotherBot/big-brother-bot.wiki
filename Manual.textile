@@ -1,4 +1,1 @@
-* [[Manual - Commands]]
-* [[Manual - Configuration]]
-* [[Manual - GameConfiguration]]
-* [[Manual - Groups]]
+Our wiki has moved to "wiki.bigbrotherbot.net":http://wiki.bigbrotherbot.net
