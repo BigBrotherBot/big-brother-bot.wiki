@@ -60,359 +60,359 @@ Example:
 
 h2. Admin Plugin 
 
-h3. @!register"
+@!register@
 
 * Level 0
 * Scope Private
 
-h3. @!register"
+@!register@
 
 register youself as a basic user 
 
-h3. @!help [<command|* Level>]@
+@!help [<command|* Level>]@
 
 * Level 0
 * Scope Private
 
     get info on how to use a command, you can use "*" for partial matches 
 
-h3. @!regtest@
+@!regtest@
 
 * Level 0
 * Scope Public or Private
 
     display your current user status 
 
-h3. @!time@
+@!time@
 
 * Level 1
 * Scope Public or Private
 
     display the servers current time 
 
-h3. @!maps@
+@!maps@
 
 * Level 2
 * Scope Public or Private
 
     list the server map rotation 
 
-h3. @!nextmap@
+@!nextmap@
 
 * Level 2
 * Scope Public or Private
 
     display the next map in rotation 
 
-h3. @!seen <name>@
+@!seen <name>@
 
 * Level 2
 * Scope Public or Private
 
     when was this player last seen? 
 
-h3. @!admins@
+@!admins@
 
 * Level 20
 * Scope Public or Private
 
     lists all the online admins 
 
-h3. @!b3@
+@!b3@
 
 * Level 20
 * Scope Public or Private
 
     say b3 version info 
 
-h3. @!greeting [<greeting>]@
+@!greeting [<greeting>]@
 
 * Level 20
 * Scope Private
 
     set or list your greeting 
 
-h3. @!list@
+@!list@
 
 * Level 20
 * Scope Public or Private
 
     list all connected players 
 
-h3. @!say@
+@!say@
 
 * Level 20
 * Scope Public
 
     say a message to all players 
 
-h3. @!spam <name> <message>@
+@!spam <name> <message>@
 
 * Level 20
 * Scope Public
 
     spam a predefined message 
 
-h3. @!spams@
+@!spams@
 
 * Level 20
 * Scope Private
 
     list spam messages 
 
-h3. @!warn <name> [<warning>]@
+@!warn <name> [<warning>]@
 
 * Level 20
 * Scope Public
 
     warn user 
 
-h3. @!warninfo <name>@
+@!warninfo <name>@
 
 * Level 20
 * Scope Public or Private
 
     display how many warning points a user has 
 
-h3. @!warnremove <name>@
+@!warnremove <name>@
 
 * Level 20
 * Scope Public
 
     remove a users last warning 
 
-h3. @!warns@
+@!warns@
 
 * Level 20
 * Scope Private
 
     list warnings 
 
-h3. @!warntest <warning>@
+@!warntest <warning>@
 
 * Level 20
 * Scope Private
 
     test a warning 
 
-h3. @!admintest@
+@!admintest@
 
 * Level 40
 * Scope Public or Private
 
     display your current user status 
 
-h3. @!aliases <name>@
+@!aliases <name>@
 
 * Level 40
 * Scope Public or Private
 
     list a players aliases 
 
-h3. @!baninfo <name>@
+@!baninfo <name>@
 
 * Level 40
 * Scope Public or Private
 
     display how many bans a user has 
 
-h3. @!find <name>@
+@!find <name>@
 
 * Level 40
 * Scope Public or Private
 
     test to find a connected player 
 
-h3. @!kick <name> [<reason>]@
+@!kick <name> [<reason>]@
 
 * Level 40
 * Scope Public
 
     kick a player 
 
-h3. @!leveltest [<name>]@
+@!leveltest [<name>]@
 
 * Level 40
 * Scope Public or Private
 
     display the status of a user 
 
-h3. @!scream <message>@
+@!scream <message>@
 
 * Level 40
 * Scope Public
 
     yell a message to all players 
 
-h3. @!tempban <name> <duration> [<reason>]@
+@!tempban <name> <duration> [<reason>]@
 
 * Level 40
 * Scope Public
 
     Temporarily ban a player. You can use Time Suffixes for durations. 
 
-h3. @!ban <name> [<reason>]@
+@!ban <name> [<reason>]@
 
 * Level 60
 * Scope Public
 
     ban a player for settings.ban_duration time 
 
-h3. @!permban <name> [<reason>]@
+@!permban <name> [<reason>]@
 
 * Level 80
 * Scope Public
 
     Permantly ban a player. 
 
-h3. @!spank <name> [<reason>]@
+@!spank <name> [<reason>]@
 
 * Level 60
 * Scope Public
 
     spank a player, naughty boy! 
 
-h3. @!unban <name>@
+@!unban <name>@
 
 * Level 60
 * Scope Public
 
     un-ban a player 
 
-h3. @!clear [<player>]@
+@!clear [<player>]@
 
 * Level 80
 * Scope Public
 
     clear all tk points and warnings 
 
-h3. @!lookup <name>@
+@!lookup <name>@
 
 * Level 80
 * Scope Private
 
     lookup a player in the database 
 
-h3. @!makereg <name>@
+@!makereg <name>@
 
 * Level 80
 * Scope Public
 
     make a name a regular * Level 1 user 
 
-h3. @!map <map>@
+@!map <map>@
 
 * Level 80
 * Scope Public
 
     switch current map 
 
-h3. @!restart@
+@!restart@
 
 * Level 80
 * Scope Public
 
     restart b3 
 
-h3. @!warnclear <name>@
+@!warnclear <name>@
 
 * Level 80
 * Scope Public
 
     clear all of a users warnings 
 
-h3. @!clientinfo <name> <field>@
+@!clientinfo <name> <field>@
 
 * Level 90
 * Scope Public or Private
 
     get info about a client 
 
-h3. @!cmdlevel <command> <level>@
+@!cmdlevel <command> <level>@
 
 * Level 90
 * Scope Private
 
     set a commands level
 
-h3. @!delgroup <group>@
+@!delgroup <group>@
 
 * Level 90
 * Scope Private
 
     remove a group and remove all clients from the group 
 
-h3. @!editgroup <group> <-n|-k|-l> <value>@
+@!editgroup <group> <-n|-k|-l> <value>@
 
 * Level 90
 * Scope Private
 
     change a group's settings 
 
-h3. @!groups <name>@
+@!groups <name>@
 
 * Level 90
 * Scope Private
 
     lists all the player's groups 
 
-h3. @!newgroup <keyword> <level> <name>@
+@!newgroup <keyword> <level> <name>@
 
 * Level 90
 * Scope Private
 
     create a new group 
 
-h3. @!pause <duration>@
+@!pause <duration>@
 
 * Level 90
 * Scope Public
 
     pause the bot from parsing 
 
-h3. @!putgroup <client> <group>@
+@!putgroup <client> <group>@
 
 * Level 90
 * Scope Public or Private
 
     add a client to a group 
 
-h3. @!rebuild@
+@!rebuild@
 
 * Level 90
 * Scope Private
 
     sync up connected players 
 
-h3. @!ungroup <client> <group>@
+@!ungroup <client> <group>@
 
 * Level 90
 * Scope Public or Private
 
     remove a client from a group 
 
-h3. @!die@
+@!die@
 
 * Level 100
 * Scope Public or Private
 
     shutdown b3 
 
-h3. @!disable <plugin>@
+@!disable <plugin>@
 
 * Level 100
 * Scope Public or Private
 
     disable a plugin 
 
-h3. @!enable <plugin>@
+@!enable <plugin>@
 
 * Level 100
 * Scope Public or Private
 
     enable a disabled plugin 
 
-h3. @!reconfig@
+@!reconfig@
 
 * Level 100
 * Scope Private
@@ -421,14 +421,14 @@ h3. @!reconfig@
 
 h2. Stats Plugin
 
-h3. @!mapstats [<name>]@
+@!mapstats [<name>]@
 
 * Level 1
 * Scope Public or Private
 
     display the current maps stats for a user 
 
-h3. @!testscore <name>@
+@!testscore <name>@
 
 * Level 1
 * Scope Public or Private
@@ -437,54 +437,54 @@ h3. @!testscore <name>@
 
 h2. Team Damage Plugin
 
-h3. @!forgive@
+@!forgive@
 
 * Level 0
 * Scope Public
 
-h3. @!forgive [<name>]@
+@!forgive [<name>]@
   forgive a player for team damaging 
 
-h3. @!forgiveall @
+@!forgiveall @
 
 * Level 0
 * Scope Public
 
   forgive all attacker tk points 
 
-h3. @!forgiveprev @
+@!forgiveprev @
 
 * Level 0
 * Scope Public
 
   forgive the last person to tk you 
 
-h3. @!forgivelist @
+@!forgivelist @
 
 * Level 0
 * Scope Private
 
   list all the players who have shot you 
 
-h3. @!grudge [<name>]@
+@!grudge [<name>]@
 
 * Level 0
 * Scope Public
 
   grudge a player for team damaging, a grudge player will not be auto-forgiven 
 
-h3. @!forgiveinfo <name>@
+@!forgiveinfo <name>@
 
 * Level 20
 * Scope Public or Private
 
   display a user's tk points 
 
-h3. @!forgiveclear@
+@!forgiveclear@
 
 * Level 60
 * Scope Public or Private
 
-h3. @!forgiveclear <name>@
+@!forgiveclear <name>@
 
   clear a user's tk points 
