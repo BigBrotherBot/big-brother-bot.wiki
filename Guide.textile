@@ -1,1 +1,9 @@
-Our wiki has moved to "wiki.bigbrotherbot.net":http://wiki.bigbrotherbot.net
+h1. Guide
+
+ * [[Community]] - The B3 community
+ * [[Installation]] - How to install B3
+ * [[Manual]] - Information on how to use B3
+ * [[FAQ]] - Frequently Asked Questions and Answers
+ * [[Plugins]] - Plugins made for B3
+ * [[Contributors]] - The people that make B3 work
+ * [[SourceRepository]] - Source is located here on GitHub and on it's Forks. Main development fork can be found "here":http://github.com/xlr8or/
