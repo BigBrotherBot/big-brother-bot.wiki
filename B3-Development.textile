@@ -1,8 +1,6 @@
 The next version of B3 is currently in development.
 
- * [/query?group=status&milestone=2.0 Feature set]
-
-Since some of you have asked I figured I'll explain how the B3 2.0 framework works. B3 2.0 relies heavily on [http://peak.telecommunity.com/DevCenter/PythonEggs Eggs]. This will make it easy to install and update b3 and to install plugins. Anything that can be separated from B3 and made it's own project will. This allows for the separate projects to grow and fix bugs on their own. If something exists already, B3 will use it instead of re-building it.
+Since some of you have asked I figured I'll explain how the B3 2.0 framework works. B3 2.0 relies heavily on "Eggs":http://peak.telecommunity.com/DevCenter/PythonEggs. This will make it easy to install and update b3 and to install plugins. Anything that can be separated from B3 and made it's own project will. This allows for the separate projects to grow and fix bugs on their own. If something exists already, B3 will use it instead of re-building it.
 
 Here's a list of some of the separate B3 modules and what they do:
 
