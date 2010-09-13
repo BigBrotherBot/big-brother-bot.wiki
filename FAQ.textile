@@ -8,10 +8,8 @@ If B3 seems to be ignoring your commands there are a few possible problems:
 
 h2. Does B3 have to be installed on the game server?
 
-Short answer, Yes. In order to read your game log files B3 has to be installed on your game server. However, if you can access your log file remotely via [http://fuse.sourceforge.net/sshfs.html sshfs], FTP, a network mount, etc. then you can install B3 anywhere that can access the game log remotely and send commands via rcon to the game server.
-
-Development B3 2.0 is expected to have some built in.
+No. B3 can read your game log file through a FTP access.
 
 h2. Can B3 run remotely?
 
-See ...
+Yes.
