@@ -60,8 +60,8 @@ can skip to Running as a Python Egg
 h3. Installing Source Distribution 
 
 # Download the latest source distribution from Github at 
-## "http://github.com/BigBrotherBot/big-brother-bot/tree/master":http://github.com/BigBrotherBot/big-brother-bot/tree/master for the current stable branche
-## "http://github.com/xlr8or/big-brother-bot/tree/master":http://github.com/xlr8or/big-brother-bot/tree/master for the development branche
+** "http://github.com/BigBrotherBot/big-brother-bot/tree/master":http://github.com/BigBrotherBot/big-brother-bot/tree/master for the current stable branche
+** "http://github.com/xlr8or/big-brother-bot/tree/master":http://github.com/xlr8or/big-brother-bot/tree/master for the development branche
 # Extract the package to a suitable location, example: /usr/local/games/b3
 
 h2. Setting up MySQL 
