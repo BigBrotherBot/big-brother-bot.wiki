@@ -27,7 +27,3 @@ Big Brother Bot is watching you!
 h2. Forums
 
 More information is available at the "B3 Forums":http://www.bigbrotherbot.com/forums
-
-h2. Trac Access
-
-If you want access to Trac to contribute to the wiki or create issue tickets, create a login on the [http://www.bigbrotherbot.com/forums B3 Forums] and send a private message to "ThorN" requesting access.
