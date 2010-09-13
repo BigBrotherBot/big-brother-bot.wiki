@@ -1,0 +1,11 @@
+Here are places that help support B3.
+
+h2. Official Forums
+
+The B3 forums is for the B3 community to discuss B3 issues and to share B3 ideas.
+
+"http://www.bigbrotherbot.com/forums":http://www.bigbrotherbot.com/forums
+
+h2. Plugin Development Wiki
+
+[[Plugins]]
