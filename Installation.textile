@@ -70,11 +70,11 @@ h2. Setting up MySQL
 
 h2. Configuring B3 
 
-See [[Configuration]] for configuration information for B3.
+See [[Manual - Configuration]] for configuration information for B3.
 
 h2. Configuring your game 
 
-See [[GameConfiguration]] for configuring your game.
+See [[Manual - GameConfiguration]] for configuring your game.
 
 h2. Running B3 
 
