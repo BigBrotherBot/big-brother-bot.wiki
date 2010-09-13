@@ -1,1 +1,32 @@
-The Wiki is currently hosted at "the BigBrotherBot site":http://www.bigbrotherbot.com/
+= Big Brother Bot =
+ * [wiki:BotGuide Guide] 
+ * [wiki:BotCommunity Community] 
+ * [wiki:BotManual/Features Features]
+
+Big Brother Bot B3 is a complete and total server administration package for online games. B3 is designed primarily to keep your server free from the derelicts of online gaming, but offers more, much more. With the stock configuration files, B3 will will keep your server free from offensive language, and team killers alike. A completely automated and customizable warning system will warn the offending players that this type of behavior is not allowed on your server, and ultimately kick, and or ban them for a predetermined time limit. 
+
+B3 was designed to be easily ported to other online games. Currently, B3 has plugins for [http://www.callofduty.com Call of Duty] (1, UO, 2 and 4), [http://www.urbanterror.net Urban Terror] and [http://www.worldofpadman.com World of Padman]. Since these games are based on the Quake III Arena engine, conversion to any game using the engine should be easy.
+
+[wiki:BotManual/Plugins Plugins] provide much of the functionality for B3. These plugins can easily be configured. An SDK is provided to make your own plugins.
+
+The future of server administering has arrived. Big Brother Bot is here to take charge of your server. Now its time to relax, enjoy some gaming, and not worry about the everyday administering that used to keep you busy while everyone else was having fun. Install B3 today, and rest easy knowing your server is safe, friendly, and jerk free 24/7.
+
+More information can be found in the BotGuide. 
+
+= Name Origin =
+
+Big Brother is the nominal leader of Oceania in Nineteen Eighty-Four, George Orwell's chilling dystopic novel. The name is now used to mean surveillance in general, usually by a government.
+
+Quoted from [http://en.wikipedia.org/wiki/Big_Brother_%281984%29 Wikipedia]
+
+B3's primary purpose is to facilitate surveillance of games servers so Big Brother seemed like an obvious choice.
+
+Big Brother Bot is watching you! 
+
+= Forums =
+
+More information is available at the [http://www.bigbrotherbot.com/forums B3 Forums].
+
+= Trac Access =
+
+If you want access to Trac to contribute to the wiki or create issue tickets, create a login on the [http://www.bigbrotherbot.com/forums B3 Forums] and send a private message to "ThorN" requesting access.
