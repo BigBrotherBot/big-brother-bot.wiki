@@ -76,6 +76,14 @@ server.game_log::
 <set name="game_log">/usr/games/cod/uo/games_mp.log</set> 
 </pre>
 
+If you want to run b3 on a different computer to your server, you can use the following syntax. It will connect over ftp. Python 2.6 is required.
+
+<pre>
+#!xml
+<set name="game_log">ftp://username:password@serverip/path/to/games_mp.log</set>
+</pre>
+
+
 h3. server.rcon_password
 
 server.rcon_password::
