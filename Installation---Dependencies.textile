@@ -6,7 +6,7 @@ h3. Python
 
 Python can be downloaded from http://www.python.org
 
-Python 2.3-2.5 is supported, 2.6 may work but is untested, and 3.0 is almost certainly unsupported.
+Python 2.3-2.6 is supported. Python 3.0 is almost certainly unsupported.
 
 Simply open the executable file you downloaded, and follow the instructions.
 
@@ -15,9 +15,6 @@ h3. MySQL
 I would recommend that you install Xampp (lite)(http://www.apachefriends.org/en/xampp.html) instead of the standard MySQL distribution, as Xampp is ludicrously easy to install, and includes phpMyAdmin, which allows you to import the sql scripts easily.
 
 If you find the MySQL section too hard, you may find it easier to use one of your web hosting databases, or a database from FreeMySQL (http://www.freemysql.net/) who provide free MySQL databases ideal for use with b3, though you may encounter some extra latency when using external databases.
-
-h3. Elementtree
-Simply download the latest executable Elementtree package from http://effbot.org/downloads/#elementtree, and install. 
 
 h3. MySQLdb
 
@@ -40,10 +37,6 @@ cd /bigbrotherbottmp
 sudo apt-get install mercurial mysqldb
 wget http://peak.telecommunity.com/dist/ez_setup.py
 sudo python ez_setup.py
-wget http://effbot.org/media/downloads/elementtree-1.2.7-20070827-preview.zip
-unzip elementtree-1.2.7-20070827-preview.zip
-cd elementtree-1.2.7-20070827-preview
-sudo python setup.py install
 sudo rm -rf /bigbrotherbottmp
 </pre>
 
