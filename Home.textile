@@ -12,7 +12,7 @@ B3 was designed to be easily ported to other online games. Currently, B3 has plu
 
 The future of server administering has arrived. Big Brother Bot is here to take charge of your server. Now its time to relax, enjoy some gaming, and not worry about the everyday administering that used to keep you busy while everyone else was having fun. Install B3 today, and rest easy knowing your server is safe, friendly, and jerk free 24/7.
 
-More information can be found in the [[BotGuide]].
+More information can be found in the [[Guide]].
 
 h2. Name Origin
 
