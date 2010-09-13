@@ -34,7 +34,7 @@ h2. Automated Warnings
 
 B3 will also automatically warn players on a variety of things.
 
-    * The [[TK Plugin]] will warn players for team damage or spawn shooting.
-    * The [[Censor Plugin]] will warn players using banned words.
-    * The [[Spam Control Plugin]] will warn players for spamming.
+    * The [[Plugin - TeamDamage]] will warn players for team damage or spawn shooting.
+    * The [[Plugin - Censor]] will warn players using banned words.
+    * The [[Plugin - Spam Control]] will warn players for spamming.
     * B3 will warn user for using un-authorized commands.
