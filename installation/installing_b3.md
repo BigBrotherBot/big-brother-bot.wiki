@@ -19,19 +19,19 @@ The example below is on a linux machine with python 2.5 installed.
 
 When installing the Win32 standalone package you can just run the installer and follow the instructions.
 
-{{:installation:screen4.png|}}
+![](screen4.png)
 
-{{:installation:screen5.png|}}
+![](screen5.png)
 
-{{:installation:screen6.png|}}
+![](screen6.png)
 
-{{:installation:screen7.png|}}
+![](screen7.png)
 
-{{:installation:screen8.png|}}
+![](screen8.png)
 
-{{:installation:screen9.png|}}
+![](screen9.png)
 
-{{:installation:screen10.png|}}
+![](screen10.png)
 
 ----
 

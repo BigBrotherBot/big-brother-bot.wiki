@@ -13,9 +13,9 @@ sudo python ez_setup.py
 
 Which will result in these two screens.
 
-{{:installation:screen1.png| Downloading the setuptools}}
+![](screen1.png)
 
-{{:installation:screen2.png| Running the setuptools}}
+![](screen2.png)
 
 
 ----

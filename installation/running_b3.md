@@ -8,15 +8,15 @@ You can run B3 from the command line when you've installed it as a source instal
  2.  Change to the B3 install directory
  3.   Run b3_run.py specifying your config file: 
 
-`<note shell>`python ./b3_run.py -c /home/b3/conf/b3.xml`</note>`
+`python ./b3_run.py -c /home/b3/conf/b3.xml`
     
 ## Command line options for running B3
 
-`<note shell>`python ./b3_run.py`</note>`
+    python ./b3_run.py
 
 Can be extended with these options:  
 
-`-c, --config `<path/configfile>`
+`-c, --config <path/configfile>`
 Running B3 specifying a specific config file. This option enables running B3 from one install for multiple gameservers when supplying different config files.
 
 `-r, --restart`
@@ -31,10 +31,10 @@ This setup will NOT initiate the configwizard when running B3 while the config f
 
 A normal startup procedure will first check if a new version of B3 is available, in this case, we're running the latest version.
 
-{{:installation:screen11.png|}}
+![](screen11.png)
 
 After a few seconds it will start up all functions of the bot and try to connect to its dependencies like the gamelog (on q3a based games) or the gameserver (on BFBC2 servers) and it will connect to the database.
 
-{{:installation:screen12.png|}}
+![](screen12.png)
 
 The screen above indicates that B3 is running properly. It might however fail and tell you what is going wrong. See the [common errors](common errors) or the [FAQ](support/faq) if something went wrong.
