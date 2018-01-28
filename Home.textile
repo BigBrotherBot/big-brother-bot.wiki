@@ -1,3 +1,0 @@
-h1. This wiki is no longer maintained!
-
-Th current documentation can be found "here":http://wiki.bigbrotherbot.net/
