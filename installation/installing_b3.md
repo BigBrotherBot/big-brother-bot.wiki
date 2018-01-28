@@ -14,7 +14,8 @@ The example below is on a linux machine with python 2.5 installed.
 
 *(You can ignore the 3 warnings, for they are files used to package the windows standalone installer)*
 
-{{:installation:screen3.png|}}
+![](screen3.png)
+
 ## MS Windows standalone Package
 
 When installing the Win32 standalone package you can just run the installer and follow the instructions.
