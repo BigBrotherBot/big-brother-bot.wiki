@@ -8,7 +8,7 @@ When you're installing the source distribution package you can unzip the source 
 
 When you are installing using the python Egg distribution package:
 
-`<note shell>`easy_install -U b3`</note>`
+`easy_install -U b3`
 
 The example below is on a linux machine with python 2.5 installed.
 
